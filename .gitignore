@@ -1,0 +1,24 @@
+# Bí mật — không bao giờ commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Phụ thuộc & build
+node_modules/
+.next/
+*.tsbuildinfo
+.venv/
+__pycache__/
+*.pyc
+
+# Cache LLM (có thể chứa nội dung brief của người dùng)
+backend/.cache/
+
+# Báo cáo, slide
+docs/
+
+# Linh tinh
+.DS_Store
+.claude/settings.local.json
